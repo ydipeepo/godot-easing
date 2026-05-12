@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://bq266s0olpu6w"
+
+[deps]
+
+files=["res://addons/godot-easing/plugin.ja.translation", "res://addons/godot-easing/plugin.en.translation"]
+
+source_file="res://addons/godot-easing/plugin.csv"
+dest_files=["res://addons/godot-easing/plugin.ja.translation", "res://addons/godot-easing/plugin.en.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

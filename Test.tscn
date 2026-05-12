@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://b3ahwpl3hd6p2"]
+
+[ext_resource type="Script" uid="uid://b5k158crc6mvk" path="res://Test.gd" id="1_myinc"]
+[ext_resource type="Script" uid="uid://cso7r5e6p4x5k" path="res://addons/godot-easing/TweenEasing.gd" id="2_8tn2x"]
+[ext_resource type="Script" uid="uid://b6eifcd045hch" path="res://addons/godot-easing/StepsEasing.gd" id="3_aq4fw"]
+[ext_resource type="Script" uid="uid://ckeepm7238u37" path="res://addons/godot-easing/BlendEasing.gd" id="4_ivycn"]
+
+[sub_resource type="Resource" id="Resource_q1uvj"]
+script = ExtResource("2_8tn2x")
+trans = 3
+ease = 3
+metadata/_custom_type_script = "uid://cso7r5e6p4x5k"
+
+[sub_resource type="Resource" id="Resource_qs82m"]
+script = ExtResource("3_aq4fw")
+round = 1
+metadata/_custom_type_script = "uid://b6eifcd045hch"
+
+[sub_resource type="Resource" id="Resource_c4vo5"]
+script = ExtResource("4_ivycn")
+easing1 = SubResource("Resource_q1uvj")
+easing2 = SubResource("Resource_qs82m")
+weight = 0.7
+metadata/_custom_type_script = "uid://ckeepm7238u37"
+
+[node name="Test" type="Control" unique_id=1997710896]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_myinc")
+easing = SubResource("Resource_c4vo5")

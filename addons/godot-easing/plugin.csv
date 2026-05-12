@@ -1,0 +1,17 @@
+keys,ja,en
+BAD_OVERSHOOT,無効な範囲のオーバーシュートを指定しました: {0} ({1} 以上 {2} 以下である必要があります),Invalid overshoot value: {0} (must be between {1} and {2})
+BAD_EASE,無効なイージングを指定しました: {0},Invalid easing specified: {0}
+BAD_X1,無効な範囲の第一制御点 X 成分を指定しました: {0} ({1} 以上 {2} 以下である必要があります),Invalid first control point X value: {0} (must be between {1} and {2})
+BAD_Y1,無効な範囲の第一制御点 Y 成分を指定しました: {0} ({1} 以上 {2} 以下である必要があります),Invalid first control point Y value: {0} (must be between {1} and {2})
+BAD_X2,無効な範囲の第二制御点 X 成分を指定しました: {0} ({1} 以上 {2} 以下である必要があります),Invalid second control point X value: {0} (must be between {1} and {2})
+BAD_Y2,無効な範囲の第二制御点 Y 成分を指定しました: {0} ({1} 以上 {2} 以下である必要があります),Invalid second control point Y value: {0} (must be between {1} and {2})
+BAD_EASING_FUNCTION,無効なイージング関数を指定しました: {0},Invalid easing function specified: {0}
+BAD_WEIGHT,無効な範囲の重みを指定しました: {0} ({1} 以上 {2} 以下である必要があります),Invalid weight value: {0} (must be between {1} and {2})
+BAD_AMPLITUDE,無効な範囲の振幅を指定しました: {0} ({1} 以上 {2} 以下である必要があります),Invalid amplitude value: {0} (must be between {1} and {2})
+BAD_PERIOD,無効な範囲の周期を指定しました: {0} ({1} 以上 {2} 以下である必要があります),Invalid period value: {0} (must be between {1} and {2})
+BAD_Y_ARRAY,無効な Y 配列を指定しました。,Invalid Y array specified
+BAD_EXPONENT,無効な範囲の加減速指数を指定しました: {0} ({1} 以上 {2} 以下である必要があります),Invalid exponent value: {0} (must be between {1} and {2})
+BAD_SEGMENTS,無効な範囲の分割数を指定しました: {0} ({1} 以上である必要があります),Invalid segment count: {0} (must be greater than or equal to {1})
+BAD_INTENSITY,無効な範囲の振れ幅を指定しました: {0} ({1} 以上 {2} 以下である必要があります),Invalid intensity value: {0} (must be between {1} and {2})
+BAD_ROUND,無効な丸め関数を指定しました: {0},Invalid rounding function specified: {0}
+BAD_TRANS,無効なカーブを指定しました: {0},Invalid transition curve specified: {0}
