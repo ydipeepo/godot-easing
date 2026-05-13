@@ -8,6 +8,7 @@ static func has_current() -> bool:
 	return _current != null
 
 static func get_current() -> Node:
+	assert(_current != null)
 	return _current
 
 static func get_message_v(message_name: StringName, message_args: Array) -> String:
@@ -28,8 +29,14 @@ static func print_error(message_name: StringName, ...message_args: Array) -> voi
 		push_error(get_message_v(message_name, message_args))
 
 static func print_warning(message_name: StringName, ...message_args: Array) -> void:
-	if has_current() and not get_current().get_suppress_error_message():
+	if has_current() and not get_current().get_suppress_warning_message():
 		push_warning(get_message_v(message_name, message_args))
+
+func get_suppress_error_message() -> bool:
+	return _suppress_error_message
+
+func get_suppress_warning_message() -> bool:
+	return _suppress_warning_message
 
 #-------------------------------------------------------------------------------
 
